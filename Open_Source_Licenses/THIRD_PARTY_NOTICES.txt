@@ -1,0 +1,123 @@
+ACRQuick v1.0.0
+Third-Party Software Notices
+
+Library build date: 2026-12-10
+
+This application includes third-party software.
+All third-party rights remain with their respective owners.
+
+Qt 6.12.1
+PySide6 6.12.1
+Shiboken6 6.12.1
+
+Built locally from official upstream source archives.
+Applicable LGPL components: GNU LGPL v3.
+See GNU and Extracted_Licenses.
+
+Source archives and build instructions:
+See SOURCE_CODE.txt and Build_Documentation.
+
+pynput 1.8.2
+GNU LGPL v3.
+See pynput-1.8.2.
+
+Python 3.15.2
+Python Software Foundation License.
+See Python.
+
+PyObjC 13.1
+MIT License.
+See the PyObjC license directories and
+Extracted_Licenses.
+
+OpenSSL 3.5.9
+Apache License 2.0.
+See OpenSSL.
+
+Zstandard 1.5.7
+BSD License option.
+See Zstandard.
+
+XZ Utils / liblzma 5.2.3
+The liblzma source code in this version
+is released into the public domain.
+See XZ-5.2.3/COPYING.txt.
+https://tukaani.org/xz/
+
+OpenSSL, Zstandard and liblzma versions above
+were recorded from the historical LrQuick build.
+ACRQuick packaged binary versions and inclusion
+remain subject to final release verification.
+
+six 1.17.0
+MIT License.
+See six-1.17.0.
+
+PyInstaller 6.22.3
+GPL with a special distribution exception
+and applicable Apache-licensed components.
+See pyinstaller-6.22.3.
+
+PyInstaller runtime components:
+Copyright PyInstaller Development Team.
+See pyinstaller-6.22.3/RUNTIME_NOTICES.txt
+and the accompanying COPYING.txt.
+
+pyinstaller-hooks-contrib 2026.11
+Used during application packaging.
+See pyinstaller-hooks-contrib-2026.11.
+
+Qt third-party components identified in the
+local build configuration and SPDX SBOM:
+
+- PCRE2 10.49
+- DoubleConversion 3.4.0
+- FreeType 2.15.0
+- HarfBuzz 15.1.0
+- libpng 1.6.59
+- libjpeg-turbo 3.2.1
+- MD4C 0.6.0
+- libtiff 4.7.2
+- libwebp 1.6.0
+
+Additional Qt third-party copyright notices
+and license texts are provided in:
+
+Qt_Third_Party/
+Qt_Third_Party/Original_Licenses/
+Extracted_Licenses/
+
+Build-generated SPDX documents:
+
+Build_Documentation/SBOM/qtbase-6.12.1.spdx
+Build_Documentation/SBOM/qtimageformats-6.12.1.spdx
+Build_Documentation/SBOM/qtsvg-6.12.1.spdx
+
+The attribution reports and build SBOM may
+include components not distributed with ACRQuick.
+
+Additional Python third-party notices:
+See Python/license.html for Expat, libffi,
+zlib, libmpdec and Zstandard bindings.
+
+Applicable third-party license terms take
+precedence over conflicting application
+license terms for those components.
+
+
+ACRQuick final static binary inventory:
+
+Qt frameworks: 6
+Qt plugins: 20
+Qt-related executable code sections matched: 34/34
+
+Bundled additional native libraries include:
+
+- libssl.3.dylib
+- libcrypto.3.dylib
+- libzstd.1.dylib
+
+The exact versions of these additional binaries
+have not been independently re-verified here.
+
+See RELEASE_VERIFICATION.txt.

@@ -1,0 +1,80 @@
+ACRQuick v1.0.0
+Open Source and Corresponding Source Information
+
+Library build date: 2026-12-10
+
+The following source archives are provided
+free of charge:
+
+- pynput-1.8.2.tar.gz
+- pyside-setup-everywhere-src-6.12.1.zip
+- qt-everywhere-src-6.12.1.tar.xz
+
+Source download:
+https://drive.google.com/drive/folders/1sxfwDI9Kp_AsE_3p_q8yKUJCTV8pxjNG
+
+Qt, PySide6 and Shiboken6 were built locally
+from the official upstream source archives.
+
+No upstream source-code patches were applied.
+Missing macOS framework symbolic links were
+restored during standalone package preparation.
+
+Build instructions, configuration information
+and library preparation scripts are provided
+in the Build_Documentation directory.
+
+Official upstream projects:
+
+https://github.com/moses-palmer/pynput
+https://code.qt.io/pyside/pyside-setup.git
+https://download.qt.io/official_releases/qt/
+https://download.qt.io/official_releases/QtForPython/
+
+Official build documentation:
+
+https://doc.qt.io/qt-6/build-sources.html
+https://doc.qt.io/qtforpython-6/building_from_source/index.html
+
+Additional information:
+
+- SHA256SUMS.txt
+- LIBRARY_BUILD_INFO.txt
+- PACKAGING_INFO.txt
+- LIBRARY_REPLACEMENT.txt
+- THIRD_PARTY_NOTICES.txt
+- Build_Documentation/README.txt
+- Build_Documentation/Scripts/
+- Build_Documentation/SBOM/
+
+Users may exercise their rights under the
+applicable open-source licenses, including
+modifying and replacing LGPL libraries and
+reverse engineering for debugging such
+modifications.
+
+The proprietary ACRQuick application code is
+separate from its third-party open-source
+components.
+
+Applicable third-party license terms take
+precedence over conflicting application
+license terms for those components.
+
+
+ACRQuick library provenance:
+
+The Qt, PySide6 and Shiboken6 runtime components
+were reused from the locally built LrQuick
+library environment dated 2026-12-10.
+
+They were copied into an independent ACRQuick
+virtual environment without recompilation.
+
+The same source archives and build documentation
+are intended to correspond to these reused libraries.
+
+All three locally retained source archives
+matched the SHA256 checksums on 2026-12-14.
+Public download integrity requires separate verification.
+The source download folder is shared with LrQuick.

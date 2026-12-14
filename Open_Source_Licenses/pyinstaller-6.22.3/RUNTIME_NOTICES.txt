@@ -1,0 +1,90 @@
+PyInstaller 6.22.3 Runtime Notices
+
+hooks/rthooks/pyi_rth_inspect.py
+#-----------------------------------------------------------------------------
+# Copyright (c) 2021-2023, PyInstaller Development Team.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+#
+# The full license is in the file COPYING.txt, distributed with this software.
+#
+# SPDX-License-Identifier: Apache-2.0
+#-----------------------------------------------------------------------------
+
+
+def _pyi_rthook():
+    import inspect
+    import os
+    import sys
+    import zipfile
+
+    # Use sys._MEIPASS with normalized path component separator. This is necessary on some platforms (i.e., msys2/mingw
+    # python on Windows), because we use string comparisons on the paths.
+
+hooks/rthooks/pyi_rth_pyside6.py
+#-----------------------------------------------------------------------------
+# Copyright (c) 2021-2023, PyInstaller Development Team.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+#
+# The full license is in the file COPYING.txt, distributed with this software.
+#
+# SPDX-License-Identifier: Apache-2.0
+#-----------------------------------------------------------------------------
+
+# The path to Qt's components may not default to the wheel layout for self-compiled PySide6 installations. Mandate the
+# wheel layout. See ``utils/hooks/qt.py`` for more details.
+
+
+def _pyi_rthook():
+    import os
+    import sys
+
+    from _pyi_rth_utils import is_macos_app_bundle, prepend_path_to_environment_variable
+
+fake-modules/_pyi_rth_utils/qt.py
+# -----------------------------------------------------------------------------
+# Copyright (c) 2024, PyInstaller Development Team.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+#
+# The full license is in the file COPYING.txt, distributed with this software.
+#
+# SPDX-License-Identifier: Apache-2.0
+# -----------------------------------------------------------------------------
+
+import os
+import importlib
+import atexit
+
+# Helper for ensuring that only one Qt bindings package is registered at run-time via run-time hooks.
+_registered_qt_bindings = None
+
+
+def ensure_single_qt_bindings_package(qt_bindings):
+
+fake-modules/_pyi_rth_utils/__init__.py
+# -----------------------------------------------------------------------------
+# Copyright (c) 2023, PyInstaller Development Team.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+#
+# The full license is in the file COPYING.txt, distributed with this software.
+#
+# SPDX-License-Identifier: Apache-2.0
+# -----------------------------------------------------------------------------
+
+import sys
+import os
+
+# A boolean indicating whether the frozen application is a macOS .app bundle.
+is_macos_app_bundle = sys.platform == 'darwin' and sys._MEIPASS.endswith("Contents/Frameworks")
+
+
+def prepend_path_to_environment_variable(path, variable_name):
+    """
+

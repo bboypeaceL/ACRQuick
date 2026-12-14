@@ -1,0 +1,99 @@
+ACRQuick v1.0.0
+Release Verification Record
+
+Verification date: 2026-12-14
+Architecture: Apple Silicon arm64
+Declared minimum macOS version: 14.4
+
+Runtime environment:
+
+Python: 3.15.2
+Qt: 6.12.1
+PySide6: 6.12.1
+Shiboken6: 6.12.1
+PyInstaller: 6.22.3
+pynput: 1.8.2
+
+Static binary verification:
+
+Mach-O binaries inspected: 103
+Architecture issues: 0
+Deployment target issues: 0
+Unknown deployment targets: 0
+Non-system absolute dependency paths: 0
+Unexpected RPATH entries: 0
+
+Minimum deployment version distribution:
+
+macOS 11.0: 68 binaries
+macOS 14.4: 35 binaries
+
+Qt-related executable code comparison:
+
+Inspected binaries: 34
+Matching executable code sections: 34
+Mismatches: 0
+
+Qt frameworks: 6
+Qt plugins: 20
+
+Externally collected Python source files:
+
+pynput: 23
+PySide6: 1
+shiboken6: 1
+
+Application functional verification:
+
+Application startup: PASS
+Menu bar operation: PASS
+Camera Raw connection: PASS
+Adjustment operation: PASS
+Connecting and Ready HUD: PASS
+Donation and update dialogs: PASS
+Photoshop automatic startup: PASS
+Photoshop termination integration: PASS
+Silent automatic startup: PASS
+
+LGPL library replacement verification:
+
+A separate application copy was created.
+QtCore was replaced with the original locally
+compiled same-version library.
+
+Library substitution: PASS
+Local ad-hoc re-signing: PASS
+Code signature verification: PASS
+Modified application launch request: PASS
+
+Source archive verification:
+
+All three locally retained source archives
+matched their recorded SHA256 checksums.
+
+Local source archive integrity: PASS
+Public source download integrity: NOT VERIFIED
+
+Source download location:
+
+https://drive.google.com/drive/folders/1sxfwDI9Kp_AsE_3p_q8yKUJCTV8pxjNG
+
+The source archives are shared with LrQuick
+because both applications reuse the same
+locally built library environment.
+
+Limitations:
+
+The binary deployment target is not proof
+of runtime compatibility with all older
+macOS versions.
+
+The library replacement test does not
+guarantee compatibility with every modified
+or independently rebuilt library.
+
+The application uses local ad-hoc code signing.
+Apple Developer ID notarization is not claimed.
+
+These technical checks do not constitute
+legal certification of license compliance.

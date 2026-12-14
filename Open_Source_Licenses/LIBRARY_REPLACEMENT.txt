@@ -1,0 +1,73 @@
+ACRQuick v1.0.0
+LGPL Library Replacement Guide
+
+Users may modify and replace applicable LGPL
+components and reverse engineer the application
+for debugging such modifications.
+
+1. Quit Photoshop and ACRQuick.
+
+2. Stop the ACRQuickWatcher LaunchAgent if installed.
+
+   launchctl bootout gui/$(id -u)/com.acrquick.watcher
+
+3. Make a separate copy of ACRQuick.app.
+   Keep the original application unchanged.
+
+4. Locate the relevant third-party components.
+
+Verified application bundle paths:
+
+pynput Python source:
+Contents/Resources/pynput/
+
+Qt dynamic frameworks:
+Contents/Frameworks/PySide6/Qt/lib/
+
+Qt plugins:
+Contents/Frameworks/PySide6/Qt/plugins/
+
+PySide6:
+Contents/Frameworks/PySide6/
+
+Shiboken6:
+Contents/Frameworks/shiboken6/
+
+5. Obtain or build an interface-compatible and
+architecture-compatible replacement component.
+
+See SOURCE_CODE.txt and Build_Documentation.
+
+6. Replace the relevant component while preserving
+required paths, dependencies and symbolic links.
+
+7. Locally re-sign the modified application.
+
+   codesign --force --deep --sign - "/path/to/ACRQuick.app"
+
+8. Verify the modified application signature.
+
+   codesign --verify --deep --strict "/path/to/ACRQuick.app"
+
+9. Launch the modified application manually.
+
+   open -n "/path/to/ACRQuick.app"
+
+macOS Accessibility and other permissions may
+need to be granted again following modification.
+
+Users may perform these modifications without
+permission from the ACRQuick developer.
+
+Release verification status:
+
+Component locations: PASS
+QtCore substitution and re-signing: PASS
+External LGPL Python module verification: PASS
+Modified application launch request: PASS
+
+Component paths were checked against the release bundle.
+See RELEASE_VERIFICATION.txt for verification scope.
+
+Compatibility with every independently rebuilt
+or modified library is not guaranteed.

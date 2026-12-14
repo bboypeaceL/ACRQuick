@@ -1,0 +1,3 @@
+f493c87157cd3861b4468f7f896857051762f44ed26f1b641e7cc5840a457087  pynput-1.8.2.tar.gz
+caf0ce32dc884bd9da97b1d66a2a98a33b2d5dea0dfaf5fc8994e2719db79d9e  pyside-setup-everywhere-src-6.12.1.zip
+cedb7a6dd4aec5d1c9d03df46028a523c9a274869528a6f3041667f47d14966f  qt-everywhere-src-6.12.1.tar.xz

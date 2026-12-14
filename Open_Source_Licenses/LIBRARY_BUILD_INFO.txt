@@ -1,0 +1,126 @@
+ACRQuick v1.0.0
+Reused Third-Party Library Build Information
+
+The following historical record describes the
+original LrQuick self-build environment.
+Its verification results are not ACRQuick
+release verification results.
+
+LrQuick v1.0.0
+Third-Party Library Build Information
+
+Build date: 2026-12-10
+
+Library versions:
+- Qt: 6.12.1
+- PySide6: 6.12.1
+- Shiboken6: 6.12.1
+- pynput: 1.8.2
+
+Build environment:
+- Architecture: arm64
+- Linkage: shared (dynamic)
+- Build type: release
+- Xcode: 27.2
+- macOS SDK: 27.2
+- Apple Clang: 21.0.0.21000401
+- LLVM: 21.1.8
+- CMake: 4.5.1
+- Ninja: 1.13.2
+- Python: 3.15.2
+- PyInstaller: 6.22.3
+
+Source provenance:
+
+Qt, PySide6 and Shiboken6 were compiled locally
+from the official upstream 6.12.1 source archives.
+
+Qt source modules:
+- qtbase
+- qtsvg
+- qtimageformats
+
+PySide6 module selection:
+- Core
+- Gui
+- Widgets
+- Network
+- DBus
+- OpenGL
+- Svg
+
+Bundled Qt frameworks:
+- QtCore
+- QtDBus
+- QtGui
+- QtNetwork
+- QtSvg
+- QtWidgets
+
+No upstream Qt or PySide6 source-code patches
+were applied during the recorded build.
+
+Missing macOS framework binary symbolic links
+were restored during standalone preparation.
+
+Official build documentation:
+
+https://doc.qt.io/qt-6/build-sources.html
+https://doc.qt.io/qtforpython-6/building_from_source/index.html
+https://www.qt.io/development/open-source-lgpl-obligations
+
+Build and configuration documentation:
+
+- Build_Documentation/README.txt
+- Build_Documentation/qt-config.summary
+- Build_Documentation/Scripts/build_qt.sh
+- Build_Documentation/Scripts/build_pyside.sh
+- Build_Documentation/Scripts/prepare_standalone.py
+- Build_Documentation/SBOM/
+- Build_Documentation/LrQuick.spec
+- Build_Documentation/requirements-release.txt
+
+Verification performed on 2026-12-10:
+
+Standalone GUI execution: PASS
+Self-built library loading verification: PASS
+LrQuick development environment test: PASS
+Packaged application functional test: PASS
+Code signature verification: PASS
+
+Executable code section comparison:
+- Inspected Qt-related binaries: 34
+- Matched: 34
+- Failed: 0
+
+Mach-O dependency inspection:
+- Inspected binaries: 101
+- Non-system absolute dependencies: 0
+- Unexpected RPATH entries: 0
+
+Library replacement:
+The original locally built QtCore binary was
+substituted into a separate application copy.
+Local ad-hoc re-signing and application operation
+were tested successfully.
+
+Source archive checksums:
+See SHA256SUMS.txt.
+
+Limitations:
+The recorded build commands were executed successfully.
+The supplied reproduction scripts were syntax checked,
+but a complete fresh rebuild using those scripts
+has not been independently tested.
+
+Bit-for-bit reproducibility is not claimed.
+Compatibility with all macOS versions is not claimed.
+
+These verification results apply to the tested
+application build and do not constitute a legal
+certification of open-source license compliance.
+
+
+ACRQuick static binary verification: PASS
+Qt executable code comparison: 34/34 matched
+See RELEASE_VERIFICATION.txt for details.

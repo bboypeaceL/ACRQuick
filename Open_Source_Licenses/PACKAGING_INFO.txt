@@ -1,0 +1,56 @@
+ACRQuick v1.0.0
+Third-Party Library Packaging Information
+
+Platform: macOS ARM64
+Declared minimum macOS version: 14.4
+Python: 3.15.2
+PyInstaller: 6.22.3
+PyInstaller hooks contrib: 2026.11
+
+Library provenance:
+
+- Qt 6.12.1: reused from local source build.
+- PySide6 6.12.1: reused from local source build.
+- Shiboken6 6.12.1: reused from local source build.
+- pynput 1.8.2: installed from PyPI.
+
+Packaging configuration:
+
+- Qt libraries are dynamically linked.
+- pynput, PySide6 and shiboken6 Python modules
+  are configured for external source collection.
+- Unused Qt modules are excluded.
+- PyInstaller onedir macOS application bundle.
+- Apple Silicon arm64 target.
+- Bundle identifier: com.acrquick.app.
+
+Native lifecycle helper:
+
+ACRQuickWatcher is an application-specific
+Swift executable using macOS system frameworks.
+
+Watcher deployment target: macOS 14.4.
+
+Build and packaging configuration:
+
+See Build_Documentation/ACRQuick.spec.
+See Build_Documentation/requirements-release.txt.
+See Build_Documentation/Scripts.
+See Build_Documentation/README.txt.
+
+Release verification:
+
+Final packaged library inventory: PASS (103 Mach-O binaries)
+Mach-O dependency audit: PASS
+Minimum macOS deployment target audit: PASS
+Executable code comparison: PASS (34/34)
+Code signature verification: PASS
+Application functional test: PASS
+LGPL library substitution and re-signing: PASS
+Local source archive verification: PASS (3/3)
+Public download integrity: NOT VERIFIED
+
+The declared deployment target does not establish
+tested compatibility with every macOS version.
+
+See RELEASE_VERIFICATION.txt for details.
