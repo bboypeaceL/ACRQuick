@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="ACRQuick.png" alt="ACRQuick 로고" width="150">
+<img src="ACRQuick-AQ.png" alt="ACRQuick 로고" width="150">
 
 # ACRQuick
 
