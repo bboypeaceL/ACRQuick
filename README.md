@@ -21,6 +21,10 @@ Adobe Photoshop의 Camera Raw를 위한 macOS 사진 보정 편의 도구
 
 </div>
 
+![Camera Raw에서 ACRQuick 보정값을 표시한 화면](hud-preview.png)
+
+*Camera Raw에서 보정값을 조절하는 모습. 사진 속 인물은 공개용 이미지에서 제거했습니다.*
+
 ## 사진에 집중하세요.
 
 ACRQuick은 Camera Raw에서 반복하는 보정 작업을 빠르게 처리하는 macOS 앱입니다. 보정 항목의 단축키를 누른 채 마우스 휠 또는 터치패드 세로 스와이프로 값을 조절하고, 단축키를 놓으면 보정을 마칩니다.
@@ -33,11 +37,15 @@ ACRQuick은 Camera Raw에서 반복하는 보정 작업을 빠르게 처리하�
 
 ### Speed Keys — 빠른 보정
 
+![ACRQuick Speed Keys 설정](speed-keys.png)
+
 - 원하는 보정 항목의 단축키를 누른 채 스크롤로 값 조절
 - 항목별 단축키와 조절 간격 설정
 - Camera Raw에서 사진을 보면서 조절
 
 ### HUD — 보정값 확인
+
+![ACRQuick HUD Settings 설정](hud-settings.png)
 
 - 현재 보정값을 화면에 표시
 - 앱의 HUD Settings에서 표시 방식 설정
