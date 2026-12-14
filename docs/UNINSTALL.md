@@ -8,4 +8,4 @@
 4. 원하는 경우 설치 기록 `com.acrquick.installer`와 개인 설정 폴더 `~/Library/Application Support/ACRQuick`도 정리합니다.
 5. 시스템 설정의 손쉬운 사용·입력 모니터링에 ACRQuick 항목이 남아 있다면 제거합니다.
 
-정확한 터미널 삭제 명령은 정식 배포 전에 검증해 추가합니다.
+자동 실행 항목 제거 후 앱을 삭제하고 Mac에서 로그아웃했다가 다시 로그인하면 Watcher 실행 상태도 정리됩니다.
