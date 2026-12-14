@@ -37,7 +37,7 @@ ACRQuick은 Camera Raw에서 반복하는 보정 작업을 빠르게 처리하�
 
 ### Speed Keys — 빠른 보정
 
-![ACRQuick Speed Keys 설정](speed-keys.png)
+![ACRQuick Speed Keys 설정](hud-settings.png)
 
 - 원하는 보정 항목의 단축키를 누른 채 스크롤로 값 조절
 - 항목별 단축키와 조절 간격 설정
@@ -45,7 +45,7 @@ ACRQuick은 Camera Raw에서 반복하는 보정 작업을 빠르게 처리하�
 
 ### HUD — 보정값 확인
 
-![ACRQuick HUD Settings 설정](hud-settings.png)
+![ACRQuick HUD Settings 설정](speed-keys.png)
 
 - 현재 보정값을 화면에 표시
 - 앱의 HUD Settings에서 표시 방식 설정
